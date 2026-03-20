@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+Thumbs.db
+.claude/
+generate-guide.cjs
+Claude-Monitor-Guide-Installation.docx
